@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T01:53:32.321Z",
+  "checkedAt": "2026-12-03T06:49:18.315Z",
   "source": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer",
   "sourceUrl": "https://gisweb.newtonma.gov/server/rest/services/Data/MapServer",
   "sourceDescription": "City of Newton GIS Data MapServer: address points, city facilities, and street centerlines",
@@ -123,8 +123,8 @@
     },
     {
       "id": "countryside-elementary-school-191-dedham-street",
-      "lat": 42.313303853504436,
-      "lon": -71.20242732970179,
+      "lat": 42.3140603293559,
+      "lon": -71.202569309636,
       "matchedAddress": "191 Dedham Street",
       "method": "official-address-point",
       "exact": true,
